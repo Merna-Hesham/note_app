@@ -1,0 +1,16 @@
+import 'package:hive_flutter/adapters.dart';
+part 'note_model_g.dart';
+
+@HiveType(typeId: 0)
+class Note{
+  @HiveField(0)
+  String title;
+
+  @HiveField(1)
+  String content;
+
+  Note({
+    required this.title,
+    required this.content
+  });
+}
